@@ -112,6 +112,8 @@ Working on the two datasets helped demonstrate the importance of accurate, consi
 
 The final workbook preserves the original datasets alongside the analysis and cleaning logs and the resulting datasets, providing a clear record of the work performed.
 
+[Download the Excel Workbook](./Excel_Data_Analysis_and_Cleaning%20project_DCL_HUB_Week2.xlsx)
+
 ---
 
 **Project Author:** Terah Ali  
