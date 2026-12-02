@@ -1,6 +1,4 @@
-Excel Data Analysis and Cleaning Exercise. 
-
-This repository contains practical assignments completed as part of my data analytics training.
+# Excel Data Analysis and Cleaning Exercise. 
 
 # 1. Project Overview
 
