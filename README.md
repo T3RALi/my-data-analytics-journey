@@ -1,6 +1,4 @@
-My Data Analytics Training Portfolio
-
-My Training Projects
+Excel Data Analysis and Cleaning Exercise. 
 
 This repository contains practical assignments completed as part of my data analytics training.
 
