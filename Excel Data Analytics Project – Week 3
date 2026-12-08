@@ -1,0 +1,100 @@
+# Excel Data Analytics Project – Week 3
+
+## 1. Project Overview
+
+This project demonstrates the practical application of Microsoft Excel in data organisation, management, analysis, and visualisation. It was completed as part of my Data Analytics Bootcamp practical assignment, with a focus on using Excel tools and functions to transform structured datasets into meaningful information for analysis and decision-making.
+
+The project covers different aspects of working with data, including product information management, sales calculations, data summarisation, budget monitoring, and performance tracking.
+
+Through this exercise, I applied Excel formulas, lookup functions, PivotTables, charts, Data Validation, and dashboard techniques to perform basic data analysis and reporting.
+
+## 2. Project Objectives
+
+The main objectives of this project were to:
+
+- Apply Excel functions to organise and analyse structured datasets.
+- Use lookup functions to retrieve relevant information from reference tables.
+- Calculate and summarise sales performance.
+- Explore data using PivotTables and visualisations.
+- Monitor budget allocation and expenditure.
+- Apply Data Validation to improve data entry consistency.
+- Develop a dashboard for monitoring key performance indicators (KPIs).
+
+## 3. Workbook Structure
+
+The workbook is organised into six worksheets, each serving a specific purpose within the analysis process.
+
+### 01. Start Here
+Provides an overview of the assignment, including project instructions, tasks, and guidance on completing the workbook.
+
+### 02. Price List
+Contains product reference information, including product IDs, product names, and unit prices. This worksheet serves as the reference table for retrieving product prices during sales analysis.
+
+### 03. Sales Data
+Contains sales transaction records. VLOOKUP was applied to retrieve unit prices from the Price List worksheet, while Excel formulas were used to calculate total sales.
+
+This worksheet demonstrates how lookup functions and calculations can be used to connect reference data with transaction records.
+
+### 04. Pivot Table
+Uses PivotTables to summarise and analyse sales performance across different regions. Sales figures are aggregated to provide a clearer understanding of regional performance.
+
+Charts were also used to present the summarised information visually, making comparisons and patterns easier to interpret.
+
+### 05. Budget Tracker
+Focuses on budget allocation and expenditure monitoring. Excel formulas were applied to calculate the amount spent, remaining budget, percentage of budget utilised, and budget status.
+
+Data Validation was also used to improve data entry consistency and control the values entered into designated cells.
+
+### 06. Dashboard
+Provides a consolidated view of key performance indicators (KPIs), comparing actual performance against predefined targets.
+
+The dashboard uses calculated values to monitor total sales, units sold, and budget expenditure, offering a simplified overview of performance.
+
+## 4. Excel Functions and Techniques Applied
+
+The following Excel tools and techniques were used throughout the project:
+
+| Function / Tool | Application |
+|---|---|
+| SUM | Calculating total sales and expenditure |
+| IF | Applying conditional logic to determine budget status |
+| VLOOKUP | Retrieving product prices from a reference table |
+| PivotTables | Summarising and analysing sales data |
+| Charts | Presenting data visually and comparing performance |
+| Data Validation | Controlling data entry and creating dropdown lists |
+| Percentage Calculations | Measuring budget utilisation and KPI performance |
+| Dashboard | Presenting key performance indicators in one place |
+
+## 5. Tools and Technologies
+
+- **Microsoft Excel:** Data entry, organisation, calculations, analysis, visualisation, and reporting.
+- **GitHub:** Project documentation, version management, and portfolio presentation.
+
+## 6. Key Learning Outcomes
+
+Working on this project strengthened my practical understanding of Microsoft Excel as a tool for data analysis and reporting.
+
+Key areas of learning included:
+
+- Organising datasets into structured worksheets for easier analysis.
+- Using VLOOKUP to retrieve information from reference tables.
+- Applying formulas to automate calculations and reduce manual work.
+- Using PivotTables to summarise large datasets and identify patterns.
+- Creating charts to communicate analytical findings.
+- Applying Data Validation to improve data quality and consistency.
+- Developing a dashboard to monitor performance against targets.
+- Understanding the importance of checking formulas, cell references, and calculated results to ensure accuracy.
+
+## 7. Project Files
+
+The repository contains:
+
+- `Complete_DCL_HUB_Week3_Starter_Workbook.xlsx` – The completed Excel workbook containing all six worksheets and the practical exercises.
+
+## 8. Conclusion
+
+This project provided an opportunity to move beyond learning individual Excel functions and apply them together in a practical data analysis workflow.
+
+From organising product and sales information to analysing regional performance, monitoring budgets, and presenting KPIs through a dashboard, the exercise reinforced the importance of accuracy, structured data management, and effective data presentation.
+
+It represents another step in my continuous development as an emerging data professional, building practical skills in data analytics and evidence-based decision-making.
