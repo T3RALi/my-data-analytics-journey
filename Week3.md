@@ -93,6 +93,4 @@ From organising product and sales information to analysing regional performance,
 
 It represents another step in my continuous development as an emerging data professional, building practical skills in data analytics and evidence-based decision-making.
 
----
-
-*Disclaimer: The dataset used in this project is fictional and intended solely for learning and demonstration purposes.*
+https://github.com/T3RALi/my-data-analytics-journey/blob/6051cd0409f957a431adb869bc1a2bfc604d7e94/Complete_DCL_HUB_Week3_Starter_Workbook.xlsx
